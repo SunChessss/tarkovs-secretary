@@ -1,19 +1,19 @@
 {
-  "version": "5.0.1",
-  "notes": "Исправлено копирование кода пати в буфер обмена",
+  "version": "5.1.0",
+  "notes": "Группа пати с автоматической синхронизацией через сервер; на карте выделение «свои / пати / общие»",
   "files": {
     "app": {
-      "url": "https://github.com/SunChessss/tarkovs-secretary/releases/download/v5.0.1/TarkovsSecretary.exe",
-      "sha256": "c29e6107ae3d1aac93c3dcab67bce993cac88f8a2289b4e0e6e59956fbfec60f",
-      "size": 13923328
+      "url": "https://github.com/SunChessss/tarkovs-secretary/releases/download/v5.1.0/TarkovsSecretary.exe",
+      "sha256": "cbcb448348f35348b2b217773470f41112651e5895dd9e9e5a31131372a170a6",
+      "size": 14003200
     },
     "core": {
-      "url": "https://github.com/SunChessss/tarkovs-secretary/releases/download/v5.0.1/core.zip",
+      "url": "https://github.com/SunChessss/tarkovs-secretary/releases/download/v5.1.0/core.zip",
       "sha256": "539c59858a06c8110e1e4cdd27868fbda713f3f2efd9545e3a4431f8ec15e4e8",
       "size": 45512375
     },
     "photos": {
-      "url": "https://github.com/SunChessss/tarkovs-secretary/releases/download/v5.0.1/photos.zip",
+      "url": "https://github.com/SunChessss/tarkovs-secretary/releases/download/v5.1.0/photos.zip",
       "sha256": "f78f5768437558ea033673e96cc073b894fe2a2d9fcedb3d436ff3dd449244fe",
       "size": 398859208
     }
