@@ -1,0 +1,17 @@
+# Build output
+native/target/
+dist/
+__pycache__/
+*.pyc
+
+# The program copied next to the assets for local use
+/TarkovsSecretary.exe
+/TarkovsSecretary.exe.old
+/.update/
+/assets/installed.json
+
+# Quest photos are shipped only inside release archives (see NOTICE.md)
+/assets/photos/
+
+# The previous WebView2 version, kept locally
+/legacy/

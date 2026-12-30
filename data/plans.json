@@ -1,0 +1,2574 @@
+{
+  "streets-of-tarkov": {
+    "bounds": [
+      [
+        323,
+        -295
+      ],
+      [
+        -280,
+        532
+      ]
+    ],
+    "rot": 180,
+    "layers": [
+      [
+        "Ground_Level",
+        "streets-of-tarkov0.svg"
+      ],
+      [
+        "Underground_Level",
+        "streets-of-tarkov1.svg"
+      ],
+      [
+        "First_Floor",
+        "streets-of-tarkov2.svg"
+      ],
+      [
+        "Second_Floor",
+        "streets-of-tarkov3.svg"
+      ],
+      [
+        "Third_Floor",
+        "streets-of-tarkov4.svg"
+      ],
+      [
+        "Fourth_Floor",
+        "streets-of-tarkov5.svg"
+      ],
+      [
+        "Fifth_Floor",
+        "streets-of-tarkov6.svg"
+      ]
+    ],
+    "tile": null,
+    "labels": [
+      [
+        [
+          9,
+          308
+        ],
+        "Primorsky Ave."
+      ],
+      [
+        [
+          9,
+          104
+        ],
+        "Primorsky Ave."
+      ],
+      [
+        [
+          9,
+          -80
+        ],
+        "Primorsky Ave."
+      ],
+      [
+        [
+          125,
+          10
+        ],
+        "Kilmov St."
+      ],
+      [
+        [
+          -104,
+          28
+        ],
+        "Kilmov St."
+      ],
+      [
+        [
+          -125,
+          210
+        ],
+        "Nikitskaya St."
+      ],
+      [
+        [
+          -112,
+          361
+        ],
+        "Verhnyaya St."
+      ],
+      [
+        [
+          -200,
+          290
+        ],
+        "Malevecha St."
+      ],
+      [
+        [
+          111,
+          251
+        ],
+        "Chekannaya St."
+      ],
+      [
+        [
+          -101,
+          441
+        ],
+        "Nizhnyaya St."
+      ],
+      [
+        [
+          174,
+          430
+        ],
+        "Razvedchikov St."
+      ],
+      [
+        [
+          140,
+          150
+        ],
+        "Zmejskij Alley"
+      ],
+      [
+        [
+          232,
+          100
+        ],
+        "Kamchatskaya St."
+      ],
+      [
+        [
+          -128,
+          -35
+        ],
+        "Kilmov Shopping Mall"
+      ],
+      [
+        [
+          -45,
+          -52
+        ],
+        "Beluga"
+      ],
+      [
+        [
+          99,
+          -71
+        ],
+        "Cardinal Apartments"
+      ],
+      [
+        [
+          230,
+          295
+        ],
+        "Construction"
+      ],
+      [
+        [
+          66,
+          305
+        ],
+        "Lexos"
+      ],
+      [
+        [
+          140,
+          300
+        ],
+        "Sparja Grocery"
+      ],
+      [
+        [
+          -175,
+          400
+        ],
+        "Cinema"
+      ],
+      [
+        [
+          -218,
+          135
+        ],
+        "Shestyorochka"
+      ],
+      [
+        [
+          -35,
+          64
+        ],
+        "Pinewood Hotel"
+      ],
+      [
+        [
+          65,
+          398
+        ],
+        "Teppakot / Koener"
+      ],
+      [
+        [
+          140,
+          362
+        ],
+        "Concordia"
+      ],
+      [
+        [
+          89,
+          -20
+        ],
+        "Cardinal Bank"
+      ],
+      [
+        [
+          239,
+          -60
+        ],
+        "LERM Expo"
+      ],
+      [
+        [
+          -64,
+          166
+        ],
+        "Sparja Express"
+      ],
+      [
+        [
+          -30,
+          138
+        ],
+        "Burger Spot"
+      ],
+      [
+        [
+          42,
+          97
+        ],
+        "Post Office"
+      ],
+      [
+        [
+          42,
+          160
+        ],
+        "Pharmacy 1"
+      ],
+      [
+        [
+          -173,
+          226
+        ],
+        "Office"
+      ],
+      [
+        [
+          -197,
+          340
+        ],
+        "Corner Restaurant"
+      ],
+      [
+        [
+          -43,
+          335
+        ],
+        "Pharmacy 2"
+      ],
+      [
+        [
+          90,
+          -277
+        ],
+        "Pharmacy 3"
+      ],
+      [
+        [
+          67,
+          230
+        ],
+        "Tarbank"
+      ],
+      [
+        [
+          211,
+          129
+        ],
+        "School"
+      ],
+      [
+        [
+          222,
+          173
+        ],
+        "Vet Clinic"
+      ],
+      [
+        [
+          -212,
+          300
+        ],
+        "Hive"
+      ],
+      [
+        [
+          -223,
+          279
+        ],
+        "Family Market"
+      ],
+      [
+        [
+          -200,
+          248
+        ],
+        "Marked Hotel"
+      ],
+      [
+        [
+          -175,
+          297
+        ],
+        "South Hotel"
+      ],
+      [
+        [
+          -119,
+          287
+        ],
+        "Abandon Factory"
+      ],
+      [
+        [
+          -80,
+          235
+        ],
+        "Diner"
+      ],
+      [
+        [
+          -13,
+          244
+        ],
+        "Primorskij 49"
+      ],
+      [
+        [
+          39,
+          230
+        ],
+        "Prestigio Cafe"
+      ],
+      [
+        [
+          -70,
+          343
+        ],
+        "Bilbo Coffee"
+      ]
+    ]
+  },
+  "ground-zero": {
+    "bounds": [
+      [
+        249,
+        -124
+      ],
+      [
+        -99,
+        364
+      ]
+    ],
+    "rot": 180,
+    "layers": [
+      [
+        "Ground_Level",
+        "ground-zero0.svg"
+      ],
+      [
+        "Underground_Level",
+        "ground-zero1.svg"
+      ],
+      [
+        "First_Floor",
+        "ground-zero2.svg"
+      ],
+      [
+        "Second_Floor",
+        "ground-zero3.svg"
+      ],
+      [
+        "Third_Floor",
+        "ground-zero4.svg"
+      ]
+    ],
+    "tile": null,
+    "labels": [
+      [
+        [
+          -50,
+          0
+        ],
+        "TerraGroup"
+      ],
+      [
+        [
+          150,
+          1
+        ],
+        "Skyside"
+      ],
+      [
+        [
+          141,
+          142
+        ],
+        "Fusion"
+      ],
+      [
+        [
+          14,
+          201
+        ],
+        "Empire"
+      ],
+      [
+        [
+          115,
+          285
+        ],
+        "Capital Insight"
+      ],
+      [
+        [
+          2,
+          324
+        ],
+        "Nakatani"
+      ],
+      [
+        [
+          80,
+          -118
+        ],
+        "Elemental Global"
+      ],
+      [
+        [
+          115,
+          104
+        ],
+        "Oasis"
+      ],
+      [
+        [
+          115,
+          30
+        ],
+        "ASAP Winery"
+      ],
+      [
+        [
+          43,
+          150
+        ],
+        "Tarbank"
+      ],
+      [
+        [
+          58,
+          234
+        ],
+        "GAGRIN Hotel"
+      ],
+      [
+        [
+          97,
+          223
+        ],
+        "M Showroom"
+      ],
+      [
+        [
+          -13,
+          48
+        ],
+        "Science Office"
+      ]
+    ]
+  },
+  "customs": {
+    "bounds": [
+      [
+        698,
+        -307
+      ],
+      [
+        -372,
+        237
+      ]
+    ],
+    "rot": 180,
+    "layers": [
+      [
+        "Ground_Level",
+        "customs0.svg"
+      ],
+      [
+        "Underground_Level",
+        "customs1.svg"
+      ],
+      [
+        "First_Floor",
+        "customs2.svg"
+      ],
+      [
+        "Second_Floor",
+        "customs3.svg"
+      ],
+      [
+        "Third_Floor",
+        "customs4.svg"
+      ]
+    ],
+    "tile": null,
+    "labels": [
+      [
+        [
+          -215,
+          -119
+        ],
+        "Big Red"
+      ],
+      [
+        [
+          200,
+          150
+        ],
+        "Dorms"
+      ],
+      [
+        [
+          404,
+          31
+        ],
+        "New Gas"
+      ],
+      [
+        [
+          331,
+          -173
+        ],
+        "Old Gas"
+      ],
+      [
+        [
+          201,
+          -127
+        ],
+        "Fortress"
+      ],
+      [
+        [
+          83,
+          -153
+        ],
+        "Crackhouse"
+      ],
+      [
+        [
+          567,
+          -67
+        ],
+        "Streamer House"
+      ],
+      [
+        [
+          -69,
+          9
+        ],
+        "Main Bridge"
+      ],
+      [
+        [
+          110,
+          85
+        ],
+        "Sniper Hill"
+      ],
+      [
+        [
+          -288,
+          -134
+        ],
+        "Storage"
+      ],
+      [
+        [
+          -211,
+          -219
+        ],
+        "Trailer Park"
+      ],
+      [
+        [
+          -66,
+          46
+        ],
+        "Junk Bridge"
+      ],
+      [
+        [
+          106,
+          -90
+        ],
+        "Repair Shop"
+      ],
+      [
+        [
+          491,
+          63
+        ],
+        "Sniper Ridge"
+      ],
+      [
+        [
+          75,
+          -9
+        ],
+        "Old Construction"
+      ],
+      [
+        [
+          200,
+          -13
+        ],
+        "Skeleton"
+      ],
+      [
+        [
+          390,
+          -94
+        ],
+        "Warehouse 3"
+      ],
+      [
+        [
+          472,
+          -67
+        ],
+        "Depot"
+      ],
+      [
+        [
+          555,
+          -118
+        ],
+        "Warehouse 7"
+      ],
+      [
+        [
+          572,
+          0
+        ],
+        "Military Checkpoint"
+      ],
+      [
+        [
+          238,
+          53
+        ],
+        "Bus Station"
+      ],
+      [
+        [
+          333,
+          -67
+        ],
+        "Warehouse 4"
+      ],
+      [
+        [
+          497,
+          110
+        ],
+        "Powerline Tower"
+      ],
+      [
+        [
+          46,
+          -59
+        ],
+        "Warehouse 17"
+      ]
+    ]
+  },
+  "factory": {
+    "bounds": [
+      [
+        77,
+        -64.5
+      ],
+      [
+        -65.5,
+        67.4
+      ]
+    ],
+    "rot": 90,
+    "layers": [
+      [
+        "Ground_Floor",
+        "factory1.svg"
+      ],
+      [
+        "Basement",
+        "factory0.svg"
+      ],
+      [
+        "Second_Floor",
+        "factory2.svg"
+      ],
+      [
+        "Third_Floor",
+        "factory3.svg"
+      ]
+    ],
+    "tile": null,
+    "labels": [
+      [
+        [
+          21,
+          39
+        ],
+        "Office Building"
+      ],
+      [
+        [
+          15.5,
+          39
+        ],
+        "Main Office"
+      ],
+      [
+        [
+          24.5,
+          39
+        ],
+        "Breach Room"
+      ],
+      [
+        [
+          30.5,
+          39
+        ],
+        "Locked Office"
+      ],
+      [
+        [
+          35,
+          39
+        ],
+        "North Stairs"
+      ],
+      [
+        [
+          9,
+          39
+        ],
+        "South Stairs"
+      ],
+      [
+        [
+          34,
+          26
+        ],
+        "Sky Bridge"
+      ],
+      [
+        [
+          29.5,
+          17
+        ],
+        "Connector"
+      ],
+      [
+        [
+          29,
+          41
+        ],
+        "Locker Rooms"
+      ],
+      [
+        [
+          15,
+          41
+        ],
+        "Sinks"
+      ],
+      [
+        [
+          20,
+          42
+        ],
+        "Hole"
+      ],
+      [
+        [
+          -3,
+          37
+        ],
+        "Platform"
+      ],
+      [
+        [
+          -21,
+          27
+        ],
+        "Servers"
+      ],
+      [
+        [
+          -18,
+          -29
+        ],
+        "Med Tent"
+      ],
+      [
+        [
+          4.5,
+          10.5
+        ],
+        "Silos"
+      ],
+      [
+        [
+          30,
+          -8.5
+        ],
+        "Heli Crash"
+      ],
+      [
+        [
+          -1,
+          16
+        ],
+        "Pit"
+      ],
+      [
+        [
+          -2,
+          -24.5
+        ],
+        "Underground Stash"
+      ],
+      [
+        [
+          -20.5,
+          23
+        ],
+        "Scav Bunker"
+      ],
+      [
+        [
+          -18,
+          50
+        ],
+        "Blue Containers"
+      ],
+      [
+        [
+          -45.5,
+          61
+        ],
+        "Wood Room"
+      ],
+      [
+        [
+          68.25,
+          -20
+        ],
+        "Glass Hall"
+      ],
+      [
+        [
+          56,
+          5
+        ],
+        "Boilers"
+      ],
+      [
+        [
+          41,
+          -11
+        ],
+        "Pumping Station"
+      ],
+      [
+        [
+          44,
+          -36
+        ],
+        "East Halls"
+      ],
+      [
+        [
+          66,
+          -42
+        ],
+        "Forklifts"
+      ],
+      [
+        [
+          18,
+          4
+        ],
+        "Rafters"
+      ]
+    ]
+  },
+  "icebreaker": {
+    "bounds": [
+      [
+        21.9,
+        -90.7
+      ],
+      [
+        -22.099420166015626,
+        90.2
+      ]
+    ],
+    "rot": 180,
+    "layers": [
+      [
+        "Основной",
+        "icebreaker0"
+      ],
+      [
+        "Helipad (1)",
+        "icebreaker1"
+      ],
+      [
+        "Gym/Canteen (2)",
+        "icebreaker2"
+      ],
+      [
+        "Archives (3)",
+        "icebreaker3"
+      ],
+      [
+        "Conference Room (4)",
+        "icebreaker4"
+      ],
+      [
+        "Cabins (5)",
+        "icebreaker5"
+      ],
+      [
+        "Officers' Deck (6)",
+        "icebreaker6"
+      ],
+      [
+        "Stairs (blocked) (7)",
+        "icebreaker7"
+      ],
+      [
+        "Bridge (8)",
+        "icebreaker8"
+      ],
+      [
+        "Bridge Roof (9)",
+        "icebreaker9"
+      ],
+      [
+        "Engine Room (-3)",
+        "icebreaker10"
+      ],
+      [
+        "Fuel Pumps (-2)",
+        "icebreaker11"
+      ],
+      [
+        "Storage/Security (-1)",
+        "icebreaker12"
+      ]
+    ],
+    "tile": [
+      256,
+      1.4151464897733554,
+      30.99170812603648,
+      1.4151464897733554,
+      128.35378662244335,
+      3,
+      180
+    ],
+    "labels": []
+  },
+  "interchange": {
+    "bounds": [
+      [
+        598,
+        -442
+      ],
+      [
+        -433,
+        426
+      ]
+    ],
+    "rot": 180,
+    "layers": [
+      [
+        "План",
+        "interchange0.svg"
+      ]
+    ],
+    "tile": null,
+    "labels": [
+      [
+        [
+          -186.4,
+          -318.7
+        ],
+        "Power Station"
+      ],
+      [
+        [
+          155,
+          -253
+        ],
+        "Go Kart"
+      ],
+      [
+        [
+          158,
+          -78.5
+        ],
+        "Four Camp"
+      ],
+      [
+        [
+          68.2,
+          312.9
+        ],
+        "Cargo Containers"
+      ],
+      [
+        [
+          -260.2,
+          123.8
+        ],
+        "Wall Break"
+      ],
+      [
+        [
+          -175.5,
+          145.1
+        ],
+        "Ramps"
+      ],
+      [
+        [
+          202.3,
+          219.4
+        ],
+        "Oli Tower"
+      ],
+      [
+        [
+          46.5,
+          -358.5
+        ],
+        "Idea Tower"
+      ],
+      [
+        [
+          263.2,
+          -11.1
+        ],
+        "Scav Camp"
+      ],
+      [
+        [
+          373.5,
+          -391.2
+        ],
+        "Highway Construction"
+      ],
+      [
+        [
+          33,
+          -222
+        ],
+        "Garage A"
+      ],
+      [
+        [
+          47,
+          -112
+        ],
+        "Garage B"
+      ],
+      [
+        [
+          0,
+          47
+        ],
+        "Garage C"
+      ],
+      [
+        [
+          20,
+          138
+        ],
+        "Garage D"
+      ],
+      [
+        [
+          -34,
+          -235
+        ],
+        "IDEA"
+      ],
+      [
+        [
+          -115,
+          -45
+        ],
+        "Goshan"
+      ],
+      [
+        [
+          -28,
+          140
+        ],
+        "OLI"
+      ],
+      [
+        [
+          87,
+          -165
+        ],
+        "Nortex"
+      ],
+      [
+        [
+          60,
+          -152
+        ],
+        "TRend"
+      ],
+      [
+        [
+          69.5,
+          -134
+        ],
+        "Mode7"
+      ],
+      [
+        [
+          19,
+          -129
+        ],
+        "TTS"
+      ],
+      [
+        [
+          -38,
+          -129
+        ],
+        "Book Store"
+      ],
+      [
+        [
+          91,
+          -119
+        ],
+        "Dino Clothes"
+      ],
+      [
+        [
+          18,
+          -103
+        ],
+        "EMERCOM"
+      ],
+      [
+        [
+          -28,
+          -103
+        ],
+        "Kostin"
+      ],
+      [
+        [
+          -65,
+          -103
+        ],
+        "Bizarro"
+      ],
+      [
+        [
+          92,
+          -87
+        ],
+        "Spiel"
+      ],
+      [
+        [
+          -18,
+          -87
+        ],
+        "Voyage"
+      ],
+      [
+        [
+          57,
+          -66
+        ],
+        "Viking"
+      ],
+      [
+        [
+          13,
+          -66
+        ],
+        "Mantis"
+      ],
+      [
+        [
+          -18,
+          -72
+        ],
+        "German"
+      ],
+      [
+        [
+          57,
+          -32
+        ],
+        "The National"
+      ],
+      [
+        [
+          13,
+          -32
+        ],
+        "Brutal"
+      ],
+      [
+        [
+          -18,
+          -25
+        ],
+        "Kiba"
+      ],
+      [
+        [
+          -34,
+          -20
+        ],
+        "Pretty Lights"
+      ],
+      [
+        [
+          92,
+          -18
+        ],
+        "Telespot"
+      ],
+      [
+        [
+          62,
+          -12
+        ],
+        "Revis"
+      ],
+      [
+        [
+          19,
+          -6
+        ],
+        "ADIK"
+      ],
+      [
+        [
+          -28,
+          0.5
+        ],
+        "Generic"
+      ],
+      [
+        [
+          92,
+          15
+        ],
+        "Top Brand"
+      ],
+      [
+        [
+          61,
+          15
+        ],
+        "Sports"
+      ],
+      [
+        [
+          70,
+          32
+        ],
+        "Yushka"
+      ],
+      [
+        [
+          19.5,
+          26
+        ],
+        "Rasmussen"
+      ],
+      [
+        [
+          -37,
+          26
+        ],
+        "Avokado"
+      ],
+      [
+        [
+          91,
+          55
+        ],
+        "Boots 4 Life"
+      ],
+      [
+        [
+          61,
+          50
+        ],
+        "Texho"
+      ],
+      [
+        [
+          6,
+          49
+        ],
+        "Dom"
+      ],
+      [
+        [
+          38,
+          -170
+        ],
+        "Father & Sons"
+      ],
+      [
+        [
+          69,
+          -150
+        ],
+        "Tarkovstar"
+      ],
+      [
+        [
+          26,
+          -149
+        ],
+        "Eastland"
+      ],
+      [
+        [
+          71,
+          -130
+        ],
+        "Arena"
+      ],
+      [
+        [
+          54,
+          -128
+        ],
+        "ТАРЗДРАВ"
+      ],
+      [
+        [
+          20,
+          -128
+        ],
+        "МЕБЕЛЬ МК"
+      ],
+      [
+        [
+          69,
+          -116
+        ],
+        "Intourist"
+      ],
+      [
+        [
+          -27,
+          -103
+        ],
+        "Burger Spot"
+      ],
+      [
+        [
+          70,
+          -94
+        ],
+        "FCK"
+      ],
+      [
+        [
+          70,
+          -87
+        ],
+        "McDaniels"
+      ],
+      [
+        [
+          64,
+          -69
+        ],
+        "Tarducks"
+      ],
+      [
+        [
+          43,
+          -69
+        ],
+        "Coffee Joy"
+      ],
+      [
+        [
+          15,
+          -74
+        ],
+        "Jacob & Jacob"
+      ],
+      [
+        [
+          -34,
+          -79
+        ],
+        "ПУШКИН"
+      ],
+      [
+        [
+          64,
+          -34
+        ],
+        "Sushi Huyushi"
+      ],
+      [
+        [
+          -17,
+          -32
+        ],
+        "Underway"
+      ],
+      [
+        [
+          67,
+          -23.5
+        ],
+        "Burger House"
+      ],
+      [
+        [
+          -34,
+          -24
+        ],
+        "Philly Cute"
+      ],
+      [
+        [
+          67,
+          -16
+        ],
+        "Shiccos"
+      ],
+      [
+        [
+          17,
+          0
+        ],
+        "МУЗЕЙ ИСТОРИИ"
+      ],
+      [
+        [
+          92,
+          17
+        ],
+        "Papillon"
+      ],
+      [
+        [
+          58,
+          13
+        ],
+        "ЗАКРЫТО НА РЕМОНТ"
+      ],
+      [
+        [
+          70,
+          27
+        ],
+        "НА-СВЯЗИ"
+      ],
+      [
+        [
+          54,
+          24
+        ],
+        "СКОРО ОТКРЫТИЕ"
+      ],
+      [
+        [
+          19,
+          26
+        ],
+        "Figaro"
+      ],
+      [
+        [
+          71,
+          47
+        ],
+        "АПТЕКА"
+      ],
+      [
+        [
+          53,
+          47
+        ],
+        "SARA"
+      ],
+      [
+        [
+          26,
+          46
+        ],
+        "Urban Clothes"
+      ],
+      [
+        [
+          91,
+          54
+        ],
+        "TECHLIGHT"
+      ],
+      [
+        [
+          39,
+          67
+        ],
+        "Fashion Store"
+      ]
+    ]
+  },
+  "the-lab": {
+    "bounds": [
+      [
+        -80,
+        -477
+      ],
+      [
+        -287,
+        -193
+      ]
+    ],
+    "rot": 270,
+    "layers": [
+      [
+        "Основной",
+        "the-lab0"
+      ],
+      [
+        "Second Level",
+        "the-lab1"
+      ],
+      [
+        "Technical",
+        "the-lab2"
+      ]
+    ],
+    "tile": [
+      175,
+      0.575,
+      281.2,
+      0.575,
+      193.7,
+      3,
+      270
+    ],
+    "labels": [
+      [
+        [
+          -230,
+          -400
+        ],
+        "Parking"
+      ],
+      [
+        [
+          -246,
+          -379
+        ],
+        "Vestibules #1"
+      ],
+      [
+        [
+          -216,
+          -379
+        ],
+        "Vestibules #2"
+      ],
+      [
+        [
+          -172,
+          -342
+        ],
+        "Main Working Area"
+      ],
+      [
+        [
+          -148,
+          -398
+        ],
+        "Negotiation Room"
+      ],
+      [
+        [
+          -130,
+          -398
+        ],
+        "Infirmary Lvl 1"
+      ],
+      [
+        [
+          -130,
+          -356
+        ],
+        "Test Room"
+      ],
+      [
+        [
+          -125,
+          -308
+        ],
+        "Server Room"
+      ],
+      [
+        [
+          -116,
+          -266
+        ],
+        "Warehouse Tunnels"
+      ],
+      [
+        [
+          -163,
+          -269
+        ],
+        "Warehouse"
+      ],
+      [
+        [
+          -170,
+          -248
+        ],
+        "Warehouse Gate"
+      ],
+      [
+        [
+          -207,
+          -305
+        ],
+        "Lecture Hall"
+      ],
+      [
+        [
+          -221,
+          -343
+        ],
+        "Recreation Area"
+      ],
+      [
+        [
+          -236,
+          -302
+        ],
+        "Gym"
+      ],
+      [
+        [
+          -241,
+          -280
+        ],
+        "Men's Locker Room"
+      ],
+      [
+        [
+          -232,
+          -280
+        ],
+        "Women's Locker Room"
+      ],
+      [
+        [
+          -259,
+          -366
+        ],
+        "Boiler Room"
+      ],
+      [
+        [
+          -260,
+          -319
+        ],
+        "Security Barracks"
+      ],
+      [
+        [
+          -260,
+          -342
+        ],
+        "Reception"
+      ],
+      [
+        [
+          -260,
+          -364
+        ],
+        "Administrative Office"
+      ],
+      [
+        [
+          -254,
+          -320
+        ],
+        "Security Office"
+      ],
+      [
+        [
+          -244,
+          -378
+        ],
+        "Security #1"
+      ],
+      [
+        [
+          -215,
+          -379
+        ],
+        "Security #2"
+      ],
+      [
+        [
+          -229,
+          -343
+        ],
+        "Conference Room"
+      ],
+      [
+        [
+          -219,
+          -302
+        ],
+        "Cafeteria"
+      ],
+      [
+        [
+          -189,
+          -401
+        ],
+        "Offices #1"
+      ],
+      [
+        [
+          -149,
+          -401
+        ],
+        "Offices #2"
+      ],
+      [
+        [
+          -130,
+          -401
+        ],
+        "Infirmary Lvl 2"
+      ],
+      [
+        [
+          -130,
+          -361
+        ],
+        "Sterile Laboratory"
+      ],
+      [
+        [
+          -169,
+          -288
+        ],
+        "Control Room"
+      ],
+      [
+        [
+          -250,
+          -281
+        ],
+        "Corridor To Building #2"
+      ]
+    ]
+  },
+  "the-labyrinth": {
+    "bounds": [
+      [
+        -52,
+        -37
+      ],
+      [
+        53,
+        76
+      ]
+    ],
+    "rot": 270,
+    "layers": [
+      [
+        "Основной",
+        "the-labyrinth0"
+      ]
+    ],
+    "tile": [
+      256,
+      2.115,
+      85.5,
+      2.115,
+      128.0,
+      3,
+      270
+    ],
+    "labels": []
+  },
+  "lighthouse": {
+    "bounds": [
+      [
+        515,
+        -998
+      ],
+      [
+        -545,
+        725
+      ]
+    ],
+    "rot": 180,
+    "layers": [
+      [
+        "Ground_Level",
+        "lighthouse0.svg"
+      ]
+    ],
+    "tile": null,
+    "labels": [
+      [
+        [
+          -30,
+          -882
+        ],
+        "Train Yard"
+      ],
+      [
+        [
+          -120,
+          -841
+        ],
+        "Drug Lab"
+      ],
+      [
+        [
+          -65,
+          -600
+        ],
+        "Water Treatment"
+      ],
+      [
+        [
+          40,
+          -618
+        ],
+        "Plant 1"
+      ],
+      [
+        [
+          -97,
+          -737
+        ],
+        "Plant 2"
+      ],
+      [
+        [
+          -189,
+          -665
+        ],
+        "Plant 3"
+      ],
+      [
+        [
+          -182,
+          -552
+        ],
+        "Pipes"
+      ],
+      [
+        [
+          18,
+          -453
+        ],
+        "Gunner Nest"
+      ],
+      [
+        [
+          -177,
+          -356
+        ],
+        "Island"
+      ],
+      [
+        [
+          -278,
+          -323
+        ],
+        "Cabins"
+      ],
+      [
+        [
+          -162,
+          -225
+        ],
+        "Cottages"
+      ],
+      [
+        [
+          -55,
+          -288
+        ],
+        "Convenience"
+      ],
+      [
+        [
+          -75,
+          -284
+        ],
+        "Red Brick"
+      ],
+      [
+        [
+          -151,
+          -243
+        ],
+        "Hillside"
+      ],
+      [
+        [
+          125,
+          -153
+        ],
+        "Boathouses"
+      ],
+      [
+        [
+          62,
+          -60
+        ],
+        "Dead Tree"
+      ],
+      [
+        [
+          0,
+          -188
+        ],
+        "Construction"
+      ],
+      [
+        [
+          -107,
+          -53
+        ],
+        "Pikes Peak Resort"
+      ],
+      [
+        [
+          -133,
+          100
+        ],
+        "Grand Chalet"
+      ],
+      [
+        [
+          -70,
+          129
+        ],
+        "Tennis Court"
+      ],
+      [
+        [
+          382,
+          496
+        ],
+        "Lightkeeper Island"
+      ],
+      [
+        [
+          -125,
+          296
+        ],
+        "Crash Site"
+      ]
+    ]
+  },
+  "reserve": {
+    "bounds": [
+      [
+        289,
+        -274
+      ],
+      [
+        -303,
+        272
+      ]
+    ],
+    "rot": 180,
+    "layers": [
+      [
+        "Ground_Level",
+        "reserve0.svg"
+      ],
+      [
+        "Bunkers",
+        "reserve1.svg"
+      ]
+    ],
+    "tile": null,
+    "labels": [
+      [
+        [
+          28,
+          -102
+        ],
+        "K Buildings"
+      ],
+      [
+        [
+          -25,
+          180
+        ],
+        "White Queen"
+      ],
+      [
+        [
+          -104,
+          93
+        ],
+        "White Pawn"
+      ],
+      [
+        [
+          -140,
+          -14.5
+        ],
+        "Black Bishop"
+      ],
+      [
+        [
+          -67,
+          -30
+        ],
+        "White Bishop"
+      ],
+      [
+        [
+          -49.5,
+          15.5
+        ],
+        "White King"
+      ],
+      [
+        [
+          14.5,
+          -10.8
+        ],
+        "Black Knight"
+      ],
+      [
+        [
+          82.2,
+          -30.2
+        ],
+        "White Knight"
+      ],
+      [
+        [
+          149,
+          -124
+        ],
+        "White Rook"
+      ],
+      [
+        [
+          161,
+          -149
+        ],
+        "Train Station"
+      ],
+      [
+        [
+          -165,
+          57
+        ],
+        "Black Pawn"
+      ],
+      [
+        [
+          167,
+          -222
+        ],
+        "Barracks"
+      ],
+      [
+        [
+          -220,
+          -13
+        ],
+        "E1 Bunkers"
+      ],
+      [
+        [
+          173,
+          -3
+        ],
+        "E2 Bunkers"
+      ],
+      [
+        [
+          80,
+          -167
+        ],
+        "д - Warehouse Bunkers"
+      ],
+      [
+        [
+          96,
+          30
+        ],
+        "Garage"
+      ],
+      [
+        [
+          55.5,
+          60.6
+        ],
+        "Mechanic"
+      ],
+      [
+        [
+          29.7,
+          29.5
+        ],
+        "Gas Station"
+      ],
+      [
+        [
+          -31,
+          -150
+        ],
+        "Shipping Yard"
+      ],
+      [
+        [
+          -1,
+          -71
+        ],
+        "K1"
+      ],
+      [
+        [
+          66,
+          -90
+        ],
+        "K2"
+      ],
+      [
+        [
+          -5.5,
+          -94
+        ],
+        "K3"
+      ],
+      [
+        [
+          60,
+          -112
+        ],
+        "K4"
+      ],
+      [
+        [
+          -10.5,
+          -115
+        ],
+        "K5"
+      ],
+      [
+        [
+          54,
+          -132
+        ],
+        "K6"
+      ],
+      [
+        [
+          -8.5,
+          175
+        ],
+        "Dome"
+      ],
+      [
+        [
+          -120,
+          37
+        ],
+        "Tarmac"
+      ]
+    ]
+  },
+  "shoreline": {
+    "bounds": [
+      [
+        504,
+        -415
+      ],
+      [
+        -1056,
+        618
+      ]
+    ],
+    "rot": 180,
+    "layers": [
+      [
+        "Ground_Level",
+        "shoreline0.svg"
+      ],
+      [
+        "Underground_Level",
+        "shoreline1.svg"
+      ],
+      [
+        "First_Floor",
+        "shoreline2.svg"
+      ],
+      [
+        "Second_Floor",
+        "shoreline3.svg"
+      ],
+      [
+        "Third_Floor",
+        "shoreline4.svg"
+      ]
+    ],
+    "tile": null,
+    "labels": [
+      [
+        [
+          -258.2,
+          -71.2
+        ],
+        "Resort"
+      ],
+      [
+        [
+          -215.8,
+          178.4
+        ],
+        "Power Station"
+      ],
+      [
+        [
+          -189.3,
+          420
+        ],
+        "Gas Station"
+      ],
+      [
+        [
+          -496,
+          257
+        ],
+        "Weather Station"
+      ],
+      [
+        [
+          -708.9,
+          93.91
+        ],
+        "Radio Tower"
+      ],
+      [
+        [
+          326,
+          -118.5
+        ],
+        "Swamp"
+      ],
+      [
+        [
+          418.4,
+          118
+        ],
+        "Village"
+      ],
+      [
+        [
+          288,
+          144
+        ],
+        "Cabins"
+      ],
+      [
+        [
+          128,
+          93
+        ],
+        "Cottages"
+      ],
+      [
+        [
+          -355,
+          188
+        ],
+        "Tank Bridge"
+      ],
+      [
+        [
+          -338.6,
+          525
+        ],
+        "Pier"
+      ],
+      [
+        [
+          216,
+          424
+        ],
+        "Scav Island"
+      ],
+      [
+        [
+          -96,
+          -6
+        ],
+        "Bus Stop"
+      ],
+      [
+        [
+          52,
+          134
+        ],
+        "Construction"
+      ],
+      [
+        [
+          -153,
+          -290
+        ],
+        "Bunker"
+      ],
+      [
+        [
+          -625,
+          484
+        ],
+        "Crane"
+      ],
+      [
+        [
+          -622,
+          -202
+        ],
+        "Scav Farm"
+      ],
+      [
+        [
+          -171,
+          -83
+        ],
+        "West Wing"
+      ],
+      [
+        [
+          -329,
+          -83
+        ],
+        "East Wing"
+      ],
+      [
+        [
+          -252,
+          -146
+        ],
+        "Admin"
+      ]
+    ]
+  },
+  "terminal": {
+    "bounds": [
+      [
+        463,
+        -580
+      ],
+      [
+        -433,
+        475
+      ]
+    ],
+    "rot": 180,
+    "layers": [
+      [
+        "План",
+        "terminal0.svg"
+      ]
+    ],
+    "tile": null,
+    "labels": []
+  },
+  "woods": {
+    "bounds": [
+      [
+        646,
+        -914
+      ],
+      [
+        -761,
+        442
+      ]
+    ],
+    "rot": 180,
+    "layers": [
+      [
+        "План",
+        "woods0.svg"
+      ]
+    ],
+    "tile": null,
+    "labels": [
+      [
+        [
+          10,
+          -3
+        ],
+        "Sawmill"
+      ],
+      [
+        [
+          -485,
+          -390
+        ],
+        "Scav Town"
+      ],
+      [
+        [
+          -517,
+          -210
+        ],
+        "Old Sawmill"
+      ],
+      [
+        [
+          -80,
+          -680
+        ],
+        "Cultist Village"
+      ],
+      [
+        [
+          290,
+          -475
+        ],
+        "USEC Camp"
+      ],
+      [
+        [
+          -188,
+          235
+        ],
+        "Military Camp"
+      ],
+      [
+        [
+          -5,
+          -515
+        ],
+        "Ponds"
+      ],
+      [
+        [
+          -252,
+          -37
+        ],
+        "Crash Site"
+      ],
+      [
+        [
+          239,
+          -65
+        ],
+        "Checkpoint"
+      ],
+      [
+        [
+          244,
+          125
+        ],
+        "Shack"
+      ],
+      [
+        [
+          -16,
+          -122
+        ],
+        "Lumber"
+      ],
+      [
+        [
+          -3,
+          -74
+        ],
+        "Cabins"
+      ],
+      [
+        [
+          -234,
+          357
+        ],
+        "Bus Stop"
+      ],
+      [
+        [
+          -327,
+          19
+        ],
+        "Jaeger's Camp"
+      ],
+      [
+        [
+          85,
+          -147
+        ],
+        "Sniper Rock"
+      ],
+      [
+        [
+          200,
+          -606
+        ],
+        "Convoy"
+      ]
+    ]
+  }
+}

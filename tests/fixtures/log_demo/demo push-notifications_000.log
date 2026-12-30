@@ -1,0 +1,6 @@
+2026-01-01 10:01:13.000|1|Info|push-notifications|ChatMessageReceived
+{"templateId": "657315ddab5a49b71f098853 description"}
+2026-01-01 10:02:13.000|1|Info|push-notifications|ChatMessageReceived
+{"templateId": "657315df034d76585f032e01 description"}
+2026-01-01 10:03:13.000|1|Info|push-notifications|ChatMessageReceived
+{"templateId": "657315ddab5a49b71f098853 successMessageText"}

@@ -1,0 +1,10 @@
+2026-01-02 09:10:00.000|1|Info|push-notifications|ChatMessageReceived
+{"templateId": "657315e270bb0b8dba00cc48 description"}
+2026-01-02 09:11:00.000|1|Info|push-notifications|ChatMessageReceived
+{"templateId": "657315df034d76585f032e01 failMessageText"}
+2026-01-02 09:12:00.000|1|Info|push-notifications|ChatMessageReceived
+{"templateId": "ffffffffffffffffffffffff description"}
+2026-01-02 09:12:30.000|1|Info|push-notifications|SomethingElse
+{"templateId": "657315e4a6af4ab4b50f3459 description"}
+2026-01-02 09:40:00.000|1|Info|push-notifications|ChatMessageReceived
+{"templateId": "657315e4a6af4ab4b50f3459 successMessageText"}

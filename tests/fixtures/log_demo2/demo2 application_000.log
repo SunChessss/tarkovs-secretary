@@ -1,0 +1,5 @@
+2026-01-02 09:00:00.000|1|Info|application|Session mode: Regular
+2026-01-02 09:00:05.000|1|Info|application|PrepareSelectedProfileLocally ProfileId:aaaaaaaaaaaaaaaaaaaaaaaa AccountId:1
+2026-01-02 09:00:05.100|1|Info|application|CompleteSelectedProfile ProfileId:aaaaaaaaaaaaaaaaaaaaaaaa AccountId:1
+2026-01-02 09:30:00.000|1|Info|application|Session mode: Pve
+2026-01-02 09:30:05.000|1|Info|application|PrepareSelectedProfileLocally ProfileId:bbbbbbbbbbbbbbbbbbbbbbbb AccountId:1
