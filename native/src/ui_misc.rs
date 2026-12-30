@@ -310,17 +310,82 @@ impl App {
         self.watcher.cmd.send(Cmd::Rescan).ok();
     }
 
+    /// Synchronisation through a relay: create a group or join one by its code.
+    fn group_ui(&mut self, ui: &mut Ui) {
+        use crate::sync::{Group, Status};
+        if self.profile.party_group.is_empty() {
+            ui.add(egui::Label::new(muted("Группа: задания напарников обновляются сами через сервер-посредник. Один игрок создаёт группу и отправляет код остальным; адрес сервера нужен только ему — он записан в коде.")).wrap());
+            ui.horizontal(|ui| {
+                ui.add(egui::TextEdit::singleline(&mut self.group_input).hint_text("Код группы · TSG1-…").desired_width(ui.available_width() - 130.0));
+                if ui.add_enabled(!self.group_input.trim().is_empty(), egui::Button::new("Войти")).clicked() {
+                    match Group::parse(&self.group_input) {
+                        Ok(group) => {
+                            self.profile.party_group = group.code();
+                            self.group_input.clear();
+                            self.syncer.reset();
+                            self.touch();
+                            self.toast(format!("Вы в группе · сервер {}", group.server));
+                        }
+                        Err(e) => self.toast_for(e, 9.0),
+                    }
+                }
+            });
+            ui.horizontal(|ui| {
+                let field = ui.add(egui::TextEdit::singleline(&mut self.settings.party_server).hint_text("Адрес сервера · 203.0.113.5:8787").desired_width(ui.available_width() - 160.0));
+                if field.lost_focus() {
+                    self.store.save_settings(&self.settings).ok();
+                }
+                if ui.add_enabled(!self.settings.party_server.trim().is_empty(), egui::Button::new("Создать группу")).clicked() {
+                    match Group::create(&self.settings.party_server) {
+                        Ok(group) => {
+                            self.store.save_settings(&self.settings).ok();
+                            self.profile.party_group = group.code();
+                            self.syncer.reset();
+                            self.touch();
+                            ui.ctx().copy_text(group.code());
+                            self.toast("Группа создана, код скопирован — отправьте его напарникам");
+                        }
+                        Err(e) => self.toast_for(e, 9.0),
+                    }
+                }
+            });
+            return;
+        }
+        let server = Group::parse(&self.profile.party_group).map(|g| g.server).unwrap_or_default();
+        ui.horizontal_wrapped(|ui| {
+            ui.label(RichText::new("● Группа").color(PARTY).font(bold(14.0)));
+            match &self.syncer.status {
+                Status::Idle => ui.label(muted("соединение…")),
+                Status::Ok(at, 0) => ui.label(muted(format!("на связи · {at} · вы пока одни"))),
+                Status::Ok(at, n) => ui.label(muted(format!("на связи · {at} · напарников {n}"))),
+                Status::Failed(e) => ui.label(RichText::new(format!("нет связи: {e}")).color(GOLD)),
+            };
+        });
+        ui.label(muted(format!("Сервер {server}. Ему передаются имя, активные задания и отмеченные цели.")));
+        ui.horizontal(|ui| {
+            if primary(ui, "Скопировать код группы").clicked() {
+                ui.ctx().copy_text(self.profile.party_group.clone());
+                self.toast("Код группы скопирован");
+            }
+            if ui.button("Выйти из группы").clicked() {
+                self.leave_group();
+                self.toast("Вы вышли из группы");
+            }
+        });
+    }
+
     fn party_card(&mut self, ui: &mut Ui) {
         let db = self.db.clone();
-        ui.add(egui::Label::new(muted("Обмен кодами: вы копируете свой код и отправляете напарникам, они — вам. В коде только активные задания и отмеченные цели, без личных данных. Обновляйте код, когда прогресс изменился.")).wrap());
+        self.group_ui(ui);
+        separator(ui);
+        ui.add(egui::Label::new(muted("Без сервера: вы копируете свой код и отправляете напарникам, они — вам. В коде только активные задания и отмеченные цели, без личных данных. Обновляйте код, когда прогресс изменился.")).wrap());
         ui.horizontal(|ui| {
             ui.label("Моё имя");
             if ui.add(egui::TextEdit::singleline(&mut self.profile.party_name).hint_text("Как вас увидят напарники").desired_width(180.0).char_limit(12)).changed() {
                 self.touch();
             }
             if primary(ui, "Скопировать мой код").clicked() {
-                let name = if self.profile.party_name.trim().is_empty() { "Игрок" } else { self.profile.party_name.trim() };
-                ui.ctx().copy_text(party::encode(name, &self.profile, &db));
+                ui.ctx().copy_text(self.party_code());
                 self.toast(format!("Код скопирован · активных заданий {}", self.live_count()));
             }
         });
@@ -351,7 +416,8 @@ impl App {
             let shared = mate.quests.iter().filter(|q| self.profile.is_live(&q.0)).count();
             ui.horizontal(|ui| {
                 ui.label(RichText::new(format!("● {}", mate.name)).color(PARTY).font(bold(14.0)));
-                ui.label(muted(format!("заданий {} · общих с вами {shared} · код от {}", mate.quests.len(), mate.at)));
+                let source = if mate.id.is_empty() { "код от" } else { "группа ·" };
+                ui.label(muted(format!("заданий {} · общих с вами {shared} · {source} {}", mate.quests.len(), mate.at)));
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                     if chip(ui, "Убрать").clicked() {
                         remove = Some(i);

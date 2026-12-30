@@ -222,6 +222,10 @@ pub struct App {
     pub save_at: Option<f64>,
     pub focus_search: bool,
     pub party_input: String,
+    pub group_input: String,
+    pub syncer: crate::sync::Syncer,
+    /// Party code that was last sent to the relay.
+    sync_sent: String,
     pub custom_name: String,
     pub custom_max: u64,
     pub custom_open: bool,
@@ -379,6 +383,9 @@ impl App {
             save_at: None,
             focus_search: false,
             party_input: String::new(),
+            group_input: String::new(),
+            syncer: Default::default(),
+            sync_sent: String::new(),
             custom_name: String::new(),
             custom_max: 1,
             custom_open: false,
@@ -447,6 +454,11 @@ impl App {
                 self.profile.set_state(id, if i % 3 == 0 { State::Done } else { State::Active });
             }
             self.profile.level = 15;
+            // A party member with half of the player's quests and thirty of their own.
+            let theirs = self.db.quests().iter().filter(|t| !t.m.is_empty()).skip(14).take(30).map(|t| t.id.clone());
+            let shared: Vec<String> = self.db.quests().iter().filter(|t| self.profile.is_live(&t.id)).step_by(2).map(|t| t.id.clone()).collect();
+            let quests = shared.into_iter().chain(theirs).map(|id| (id, 0)).collect();
+            self.profile.party = vec![Mate { id: String::new(), name: "Напарник".into(), at: "2026-12-30 12:00".into(), quests }];
             let mut scan = Scan::default();
             for k in 0..23u32 {
                 let loc = ["bigmap", "woods", "shoreline", "bigmap", "interchange", "factory4_day"][k as usize % 6];
@@ -506,6 +518,10 @@ impl App {
                 self.open_map(id, task, None, loot);
                 if let (Some(m), Some(layer)) = (&mut self.map, l.layer) {
                     m.set_layer(layer);
+                }
+                if let (Some(m), true, Ok(who)) = (&mut self.map, l.shot.is_some(), std::env::var("TS_WHO")) {
+                    use crate::ui_map::Who;
+                    m.who = match who.as_str() { "mine" => Who::Mine, "party" => Who::Party, "shared" => Who::Shared, _ => Who::All };
                 }
                 if let (Some(m), true) = (&mut self.map, l.shot.is_some() && std::env::var_os("TS_BOXES").is_some()) {
                     m.show = [false, false, false, false, false, true, false];
@@ -590,6 +606,66 @@ impl App {
 
     pub fn set_state(&mut self, id: &str, state: State) {
         self.profile.set_state(id, state);
+        self.touch();
+    }
+
+    pub fn party_code(&self) -> String {
+        let name = if self.profile.party_name.trim().is_empty() { "Игрок" } else { self.profile.party_name.trim() };
+        crate::party::encode(name, &self.profile, &self.db)
+    }
+
+    /// Exchange with the relay of the group: at once when the player's quests changed, else every `PERIOD` seconds.
+    fn sync_pump(&mut self, ctx: &egui::Context) {
+        use crate::sync::{self, Group, Status};
+        if self.profile.party_group.is_empty() || self.launch.shot.is_some() {
+            return;
+        }
+        let now = ctx.input(|i| i.time);
+        if let Some(result) = self.syncer.take() {
+            match result {
+                Ok(lines) => {
+                    let fresh = sync::mates(&lines, &self.db, chrono::Local::now());
+                    let count = fresh.len();
+                    if sync::merge(&mut self.profile.party, fresh) {
+                        self.touch();
+                    }
+                    self.syncer.status = Status::Ok(chrono::Local::now().format("%H:%M:%S").to_string(), count);
+                }
+                Err(e) => {
+                    self.sync_sent.clear();
+                    self.syncer.status = Status::Failed(e);
+                }
+            }
+        }
+        if self.syncer.busy() {
+            return;
+        }
+        let code = self.party_code();
+        let waited = self.syncer.last.map_or(f64::MAX, |at| now - at);
+        if waited >= sync::PERIOD || (code != self.sync_sent && waited >= 3.0) {
+            match Group::parse(&self.profile.party_group) {
+                Ok(group) => {
+                    if self.profile.party_member.is_empty() {
+                        self.profile.party_member = sync::random_id();
+                        self.touch();
+                    }
+                    self.sync_sent = code.clone();
+                    self.syncer.start(group, self.profile.party_member.clone(), code, ctx, now);
+                }
+                Err(e) => self.syncer.status = Status::Failed(e),
+            }
+        }
+        ctx.request_repaint_after_secs(2.0);
+    }
+
+    pub fn leave_group(&mut self) {
+        if let (Ok(group), false) = (crate::sync::Group::parse(&self.profile.party_group), self.profile.party_member.is_empty()) {
+            crate::sync::leave(group, self.profile.party_member.clone());
+        }
+        self.profile.party_group.clear();
+        self.profile.party.retain(|m| m.id.is_empty());
+        self.syncer.reset();
+        self.sync_sent.clear();
         self.touch();
     }
 
@@ -952,6 +1028,8 @@ impl App {
         self.profile.custom = old.custom;
         self.profile.party = old.party;
         self.profile.party_name = old.party_name;
+        self.profile.party_group = old.party_group;
+        self.profile.party_member = old.party_member;
         self.profile.pid = old.pid;
         self.profile.wipe_seen = old.wipe_seen;
     }
@@ -1140,6 +1218,7 @@ impl eframe::App for App {
         self.images.begin_frame();
         self.pump();
         self.prices_pump();
+        self.sync_pump(&ctx);
         if !self.update_asked && self.settings.updates {
             self.update_asked = true;
             self.updater.start(ui.ctx());

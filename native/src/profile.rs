@@ -69,6 +69,10 @@ pub struct Profile {
     pub story: HashMap<String, bool>,
     pub party: Vec<Mate>,
     pub party_name: String,
+    /// Code of the relay group the player is in; empty when not in one.
+    pub party_group: String,
+    /// The player's id in relay groups.
+    pub party_member: String,
     /// Pictures from exports of the browser version; moved to files on import.
     #[serde(skip_serializing)]
     pub photos: HashMap<String, Vec<String>>,
@@ -192,6 +196,9 @@ impl Profile {
 
     /// Add a party member from a pasted code. A code from the same name replaces the earlier one.
     pub fn add_mate(&mut self, mate: Mate) -> Result<(), String> {
+        if self.party.iter().any(|m| m.name == mate.name && !m.id.is_empty()) {
+            return Err(format!("{} уже в пати через группу и обновляется сам.", mate.name));
+        }
         if let Some(old) = self.party.iter_mut().find(|m| m.name == mate.name) {
             *old = mate;
             return Ok(());

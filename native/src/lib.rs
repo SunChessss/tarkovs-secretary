@@ -4,6 +4,7 @@ pub mod geo;
 pub mod images;
 pub mod logs;
 pub mod party;
+pub mod sync;
 pub mod profile;
 pub mod raid;
 pub mod ui_boxes;

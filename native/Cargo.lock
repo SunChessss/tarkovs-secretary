@@ -2285,7 +2285,7 @@ dependencies = [
 
 [[package]]
 name = "tarkovs-secretary"
-version = "5.0.1"
+version = "5.1.0"
 dependencies = [
  "base64",
  "chrono",

@@ -76,6 +76,18 @@ pub enum Scope {
     All,
 }
 
+/// Whose quests are marked when the party is not empty.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum Who {
+    All,
+    /// The player's quests, shared ones included.
+    Mine,
+    /// Quests that only party members have.
+    Party,
+    /// Quests the player and a party member both have.
+    Shared,
+}
+
 pub struct Mark {
     pub p: P3,
     /// Position on the plan as fractions of its size.
@@ -101,6 +113,7 @@ pub struct MapView {
     pub obj: Option<usize>,
     pub loot: Option<String>,
     pub scope: Scope,
+    pub who: Who,
     pub layer: usize,
     pub show: [bool; 7],
     /// Story chapter whose steps are marked.
@@ -255,6 +268,7 @@ impl App {
             obj,
             loot,
             scope,
+            who: Who::All,
             box_kind: String::new(),
             story: None,
             layer: 0,
@@ -403,7 +417,7 @@ impl App {
         let db = self.db.clone();
         let mates: Vec<bool> = db.quests().iter().map(|t| self.profile.party.iter().any(|m| m.has(&t.id))).collect();
         let Some(m) = &mut self.map else { return };
-        let key = format!("{:?}{:?}{}{}{:?}{}{}{}", m.scope, m.show, m.query, m.layer, m.only_floor, self.rev, self.profile.party.len(), m.box_kind);
+        let key = format!("{:?}{:?}{:?}{}{}{:?}{}{}{}", m.scope, m.who, m.show, m.query, m.layer, m.only_floor, self.rev, self.profile.party.len(), m.box_kind);
         if !m.dirty && key == m.visible_key {
             return;
         }
@@ -439,6 +453,17 @@ impl App {
                         Scope::All => false,
                     };
                     if hidden {
+                        return false;
+                    }
+                    let theirs = mates[t] && !p.is_live(id);
+                    let off = match m.who {
+                        _ if matches!(m.scope, Scope::One | Scope::Loot) => false,
+                        Who::All => false,
+                        Who::Mine => theirs,
+                        Who::Party => !theirs,
+                        Who::Shared => !(mates[t] && p.is_live(id)),
+                    };
+                    if off {
                         return false;
                     }
                 }
@@ -505,6 +530,20 @@ impl App {
                     }
                 }
             });
+            if !self.profile.party.is_empty() && matches!(m.scope, Scope::Active | Scope::Todo | Scope::All) {
+                for (value, label, hint) in [
+                    (Who::All, "Все", "Свои задания и задания напарников"),
+                    (Who::Mine, "Свои", "Только ваши задания, включая общие с пати"),
+                    (Who::Party, "Пати", "Задания, которые есть только у напарников — фиолетовые метки"),
+                    (Who::Shared, "Общие", "Задания, активные и у вас, и у напарника — метки с фиолетовым ободком"),
+                ] {
+                    if ui.add(egui::Button::new(label).selected(m.who == value)).on_hover_text(hint).clicked() && m.who != value {
+                        m.who = value;
+                        m.sel = None;
+                        m.group.clear();
+                    }
+                }
+            }
             if ui.button("−").clicked() {
                 m.zoom = (m.zoom * 0.75).max(1.0);
             }
@@ -662,6 +701,7 @@ impl App {
         }
         let done: Vec<bool> = db.quests().iter().map(|t| self.profile.is_done(&t.id)).collect();
         let live: Vec<bool> = db.quests().iter().map(|t| self.profile.is_live(&t.id)).collect();
+        let mates: Vec<bool> = db.quests().iter().map(|t| self.profile.party.iter().any(|m| m.has(&t.id))).collect();
         let ppp = ui.ctx().pixels_per_point();
         let Some(m) = &mut self.map else { return Vec::new() };
         let info = &db.maps[&m.id];
@@ -866,7 +906,9 @@ impl App {
                 }
             };
             // A goal that only party members have is drawn in the party colour.
-            let party_only = a.task.is_some_and(|t| !live[t] && !done[t] && m.scope == Scope::Active);
+            let party_only = a.task.is_some_and(|t| mates[t] && !live[t] && !done[t]);
+            // A goal the player shares with a party member keeps its colour and gets a party rim.
+            let shared = a.task.is_some_and(|t| mates[t] && live[t]);
             let mut color = if party_only { PARTY } else { mark_color(a) };
             let mut text_color = dark;
             if off {
@@ -901,7 +943,13 @@ impl App {
                 if hovered {
                     hit = Some(g);
                 }
-                let edge = Stroke::new(2.0, if selected || hovered { Color32::WHITE } else { Color32::from_rgb(0x0c, 0x0f, 0x10) });
+                let edge = if selected || hovered {
+                    Stroke::new(2.0, Color32::WHITE)
+                } else if shared {
+                    Stroke::new(3.0, if off { PARTY.gamma_multiply(0.6) } else { PARTY })
+                } else {
+                    Stroke::new(2.0, Color32::from_rgb(0x0c, 0x0f, 0x10))
+                };
                 let tail = vec![c + vec2(-rad * 0.866, rad * 0.5), c + vec2(rad * 0.866, rad * 0.5), at];
                 painter.circle_filled(at, 2.5, Color32::from_black_alpha(120));
                 painter.add(egui::Shape::convex_polygon(tail.clone(), color, edge));

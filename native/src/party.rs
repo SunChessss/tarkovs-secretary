@@ -1,4 +1,4 @@
-//! Sharing active quests with party members through a copy-and-paste code. No network is used.
+//! Sharing active quests with party members through a code: pasted by hand or sent through a relay (see `sync`).
 //!
 //! The code is `TS1-` followed by URL-safe base64 of: version, name, quest count,
 //! then for every active quest its 12-byte id and a bit mask of finished objectives,
@@ -18,6 +18,9 @@ pub const MATES_MAX: usize = 4;
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize, Default)]
 pub struct Mate {
+    /// Member id on the relay; empty when the code was pasted by hand.
+    #[serde(default)]
+    pub id: String,
     pub name: String,
     /// Local date and time when the code was pasted.
     pub at: String,
@@ -115,7 +118,7 @@ pub fn decode(code: &str, db: &Db, now: &str) -> Result<Mate, String> {
         })
         .filter(|q| db.task(&q.0).is_some_and(|t| !t.h))
         .collect();
-    Ok(Mate { name: if name.is_empty() { "Напарник".into() } else { name }, at: now.to_string(), quests })
+    Ok(Mate { id: String::new(), name: if name.is_empty() { "Напарник".into() } else { name }, at: now.to_string(), quests })
 }
 
 #[cfg(test)]

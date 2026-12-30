@@ -1,6 +1,6 @@
 [package]
 name = "tarkovs-secretary"
-version = "5.0.1"
+version = "5.1.0"
 edition = "2021"
 description = "Tarkov's Secretary: local quest and map helper for Escape from Tarkov"
 license = "MIT"
