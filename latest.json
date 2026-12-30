@@ -1,0 +1,21 @@
+{
+  "version": "5.0.0",
+  "notes": "Новое имя, автообновление, раздел «Сюжет», контейнеры на картах.",
+  "files": {
+    "app": {
+      "url": "https://github.com/SunChessss/tarkovs-secretary/releases/download/v5.0.0/TarkovsSecretary.exe",
+      "sha256": "a022cc6aca7c6ac156bb6af4866286452899ad72eb95b87ce7f892791a7916f2",
+      "size": 13822464
+    },
+    "core": {
+      "url": "https://github.com/SunChessss/tarkovs-secretary/releases/download/v5.0.0/core.zip",
+      "sha256": "539c59858a06c8110e1e4cdd27868fbda713f3f2efd9545e3a4431f8ec15e4e8",
+      "size": 45512375
+    },
+    "photos": {
+      "url": "https://github.com/SunChessss/tarkovs-secretary/releases/download/v5.0.0/photos.zip",
+      "sha256": "f78f5768437558ea033673e96cc073b894fe2a2d9fcedb3d436ff3dd449244fe",
+      "size": 398859208
+    }
+  }
+}
